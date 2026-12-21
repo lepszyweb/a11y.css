@@ -71,7 +71,7 @@
     "postcss": "^8.2.13",
     "postcss-cli": "^12.0.0",
     "prismjs": "^1.21.0",
-    "sass": "^1.43.3",
+    "sass": "^2.1.0",
     "showdown": "^2.0.2",
     "stylelint": "^18.1.0",
     "stylelint-config-recommended": "^19.1.0",
